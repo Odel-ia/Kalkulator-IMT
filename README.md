@@ -1,4 +1,4 @@
-# Kalkulator-IMT
+# Program Kalkulator IMT (Indeks Massa Tubuh) berdasarkan Jenis Kelamin dan Usia
 
 **Tugas Proyek dari Mata Kuliah Berpikir Komputasional dan Pengenalan Pemrograman (CII-1A3)**
 
@@ -26,25 +26,10 @@ Program CLI **Kalkulator Indeks Massa Tubuh (IMT)** berbasis bahasa Go untuk men
 - **Mode Tracing**: Opsi untuk menampilkan langkah perhitungan variabel secara detail.
 - **Riwayat Perhitungan**: Melihat daftar hasil perhitungan yang telah dilakukan dalam satu sesi.
 
-## Flowchart
-
-Diagram alir program terdiri dari 2 bagian dalam satu file ([FLOWCHART.png](./FLOWCHART.png)):
-1. **Bagian 1 — Alur Utama (Menu dan Riwayat)**
-2. **Bagian 2 — Proses Menu 1 (Input, Hitung, dan Simpan)**
-
-![Flowchart Program Kalkulator IMT](./FLOWCHART.png)
-
 ## Cara Menjalankan
 
 Pastikan [Go](https://go.dev/) sudah terpasang di sistem Anda.
 
 ```bash
 go run .
-```
-
-Atau kompilasi terlebih dahulu:
-
-```bash
-go build -o kalkulator-imt .
-./kalkulator-imt
 ```
