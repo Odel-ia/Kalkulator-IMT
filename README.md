@@ -31,5 +31,5 @@ Program CLI **Kalkulator Indeks Massa Tubuh (IMT)** berbasis bahasa Go untuk men
 Pastikan [Go](https://go.dev/) sudah terpasang di sistem Anda.
 
 ```bash
-go run .
+go run main.go
 ```
